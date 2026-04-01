@@ -1,0 +1,4 @@
+project_name: "incident-response-template"
+default_mode: "incident_response"
+providers: "local"
+tools: "jq,python3"

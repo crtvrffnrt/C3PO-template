@@ -1,0 +1,4 @@
+{
+  "mode": "incident_response",
+  "input": "examples/sample-logs"
+}

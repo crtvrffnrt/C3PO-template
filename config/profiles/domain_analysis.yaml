@@ -1,0 +1,4 @@
+project_name: "domain-analysis-template"
+default_mode: "domain_analysis"
+providers: "codex,gemini,local"
+tools: "curl,jq,python3,nuclei"

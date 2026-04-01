@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+logs/
+output/
+runtime/
+*.log
+.env
+.env.*
+!.env.example
+*.token
+*.secret
+.DS_Store
+web/node_modules/
+web/dist/
+coverage/
+.pytest_cache/
